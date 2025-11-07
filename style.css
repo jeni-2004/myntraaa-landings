@@ -1,0 +1,240 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #fff;
+  color: #333;
+}
+
+/* Header */
+header {
+  background-color: palevioletred;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  background-color: #fff0f5;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.hero-text {
+  max-width: 400px;
+}
+
+.hero-text h2 {
+  font-size: 32px;
+}
+
+.hero-text span {
+  color: palevioletred;
+}
+
+.hero-text p {
+  margin: 15px 0;
+}
+
+#shop-btn {
+  background-color: palevioletred;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.hero-img {
+  width: 300px;
+  border-radius: 10px;
+  margin-top: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+/* Hero Image Blur to Clear Animation */
+.hero-img {
+  width: 300px;
+  border-radius: 10px;
+  margin-top: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  filter: blur(8px);
+  opacity: 0;
+  animation: clearImage 2s ease forwards;
+}
+
+/* Keyframes for blur-to-clear effect */
+@keyframes clearImage {
+  0% {
+    filter: blur(8px);
+    opacity: 0;
+    transform: scale(1.05);
+  }
+  100% {
+    filter: blur(0);
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Categories */
+.section {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.category-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.category-card {
+  width: 200px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+}
+
+.category-card:hover {
+  transform: scale(1.05);
+}
+
+.category-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.category-card h3 {
+  background-color: palevioletred;
+  color: white;
+  padding: 10px;
+}
+
+/* Offers */
+.offers {
+  background-color: #ffe6eb;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.offers img {
+  width: 300px;
+  margin-top: 20px;
+  border-radius: 10px;
+}
+
+/* Footer */
+footer {
+  background-color: #282c3f;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+/* Animation for category images */
+.category-card {
+  width: 200px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.category-card:hover {
+  transform: scale(1.08);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.category-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.category-card:hover img {
+  transform: scale(1.1);
+}
+
+/* Optional: smooth fade for the title */
+.category-card h3 {
+  background-color: #ff3f6c;
+  color: white;
+  padding: 10px;
+  transition: background-color 0.4s ease;
+}
+
+.category-card:hover h3 {
+  background-color: #e82f5b;
+}
+/* New Arrivals Section */
+.arrivals {
+  background-color: #fff8fa;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.arrivals-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.arrival-card {
+  width: 200px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: white;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.arrival-card:hover {
+  transform: translateY(-10px);
+}
+
+.arrival-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.arrival-card h3 {
+  background-color: #ff3f6c;
+  color: white;
+  padding: 10px;
+  font-size: 16px;
+}
+
